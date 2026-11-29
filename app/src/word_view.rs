@@ -2475,12 +2475,28 @@ fn paint_paragraph_block(
                     fonts, ln.slot, ln.px_size, draw_x, baseline_y, eff_color, &ln.text,
                 );
             } else if item.block_idx == 0 && w.doc.blocks.len() == 1 {
-                surface.draw_text(
+                // Blank-sheet placeholder. When the inline `+ Image` / `+ Table`
+                // affordance chips are also active on this exact line, reserve
+                // right-side room so the ghost text never renders under the chips.
+                let affordance_active = is_focused
+                    && w.active_table_cell.is_none()
+                    && w.cursor_block == item.block_idx
+                    && item.lines.len() == 1
+                    && p.list_kind == ListKind::None
+                    && !w.has_selection()
+                    && content_w >= 260.0;
+                let clip_w = if affordance_active {
+                    (content_w - 168.0).max(80.0)
+                } else {
+                    content_w
+                };
+                surface.draw_text_clipped(
                     fonts,
                     FontSlot::SansRegular,
                     ln.px_size,
                     draw_x,
                     baseline_y,
+                    clip_w,
                     StudioTheme::sheet_ink_muted(),
                     "Start writing on this A4 sheet, type / for Math (/sum, /quad), or select words to highlight…",
                 );
@@ -2568,17 +2584,23 @@ fn paint_paragraph_block(
             && !w.has_selection()
             && content_w >= 260.0
         {
-            let hint_px = (10.6 * scale).clamp(9.5, 13.0);
-            surface.draw_text_clipped(
-                fonts,
-                FontSlot::SansRegular,
-                hint_px,
-                draw_x + 8.0,
-                baseline_y,
-                (content_w - 168.0).max(80.0),
-                StudioTheme::ink_muted(),
-                "Type prose, /table 4x3, /image, or | Col A | Col B |…",
-            );
+            // On a completely blank sheet the dedicated "Start writing on this A4
+            // sheet…" placeholder already drew above — never stack a second ghost
+            // hint on top of it (v3.0.17 overlap fix).
+            let is_blank_sheet_line = item.block_idx == 0 && w.doc.blocks.len() == 1;
+            if !is_blank_sheet_line {
+                let hint_px = (10.6 * scale).clamp(9.5, 13.0);
+                surface.draw_text_clipped(
+                    fonts,
+                    FontSlot::SansRegular,
+                    hint_px,
+                    draw_x + 8.0,
+                    baseline_y,
+                    (content_w - 168.0).max(80.0),
+                    StudioTheme::ink_muted(),
+                    "Type prose, /table 4x3, /image, or | Col A | Col B |…",
+                );
+            }
 
             let chip_px = (10.0 * scale).clamp(9.2, 12.2);
             let chip_h = (ln.line_h - 3.0).clamp(18.0, 24.0);
