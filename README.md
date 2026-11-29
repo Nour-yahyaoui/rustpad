@@ -1,28 +1,55 @@
 # RustPad Studio `v3.0.17` — Native, Inline Math Library & Pure Offline Word/PDF Suite
 
-
 [![committers.top badge](https://user-badge.committers.top/tunisia/Nour-yahyaoui.svg)](https://user-badge.committers.top/tunisia/Nour-yahyaoui)
-[![Release v3.0.13](https://img.shields.io/badge/release-v3.0.13-A83E26?style=flat-square)](https://github.com/Nour-yahyaoui/rustpad/releases/tag/v3.0.13)
+[![Release v3.0.17](https://img.shields.io/badge/release-v3.0.17-A83E26?style=flat-square)](https://github.com/Nour-yahyaoui/rustpad/releases/tag/v3.0.17)
 [![Zero Crates.io Deps](https://img.shields.io/badge/crates.io%20deps-0%20(100%25%20stdlib)-2B5E42?style=flat-square)](Cargo.toml)
 [![Live Showcase](https://img.shields.io/badge/web-rustpad--studio.vercel.app-1D4E7A?style=flat-square)](https://rustpad-studio.vercel.app/)
 [![Portfolio](https://img.shields.io/badge/portfolio-nour--yahyaoui.vercel.app-1A1917?style=flat-square)](https://nour-yahyaoui.vercel.app/projects/rustpad)
 
+**RustPad Studio (`rustpad`) `v3.0.17`** is a native, sovereign, **zero-dependency (`0` external `crates.io` crates)** desktop & CLI document intelligence engine written in **100% pure Rust**. Built directly on native Win32 GDI + Windows 11 DWM & Linux X11 with a custom TrueType (`.ttf`) 4×4 supersampled rasterizer, 83+ classical multi-span inline math templates (`Alt+=` / `/math`), non-blocking `LazyZipArchive` 100+ MB `.docx` streaming parser, OOXML validator & corrupt-archive repair engine, character/paragraph redline & conflict-aware 3-way `.docx` smart merger, permanent `.docx` redactor plus modeled-content PDF redaction tools, and pure-Rust offline OCR — shipping as a **~5.5 MB** standalone native executable (`< 90 ms` cold start, `0` Electron/Chromium/WebView bloat, no bundled AI agent, no telemetry). On first launch after download, a native **Setup & Desktop Installation Wizard** (`rustpad --setup`) offers a real per-user install with Desktop/Start Menu shortcuts, `.docx`/`.pdf` associations, User `PATH`, and a clean uninstaller — zero Admin/UAC.
 
-**RustPad Studio (`rustpad`) `v3.0.17`** is a native, sovereign, **zero-dependency (`0` external `crates.io` crates)** desktop & CLI document intelligence engine written in **100% pure Rust**. Built directly on native Win32 GDI + Windows 11 DWM & Linux X11 with a custom TrueType (`.ttf`) 4×4 supersampled rasterizer, 83+ classical multi-span inline math templates (`Alt+=` / `/math`), non-blocking `LazyZipArchive` 100+ MB `.docx` streaming parser, OOXML validator & corrupt-archive repair engine, character/paragraph redline & conflict-aware 3-way `.docx` smart merger, permanent `.docx` redactor plus modeled-content PDF redaction tools, and pure-Rust offline OCR — shipping as a **~4.1 MB** standalone native executable (`< 90 ms` cold start, `0` Electron/Chromium/WebView bloat, no bundled AI agent, no telemetry).
-
-> **Portfolio Case Study**: [nour-yahyaoui.vercel.app/projects/rustpad](https://nour-yahyaoui.vercel.app/projects/rustpad) · **Interactive Studio Showcase**: [rustpad-studio.vercel.app](https://rustpad-studio.vercel.app/) · **Latest Release (`v3.0.13`)**: [GitHub Releases](https://github.com/Nour-yahyaoui/rustpad/releases/tag/v3.0.17)
+> **Portfolio Case Study**: [nour-yahyaoui.vercel.app/projects/rustpad](https://nour-yahyaoui.vercel.app/projects/rustpad) · **Interactive Studio Showcase**: [rustpad-studio.vercel.app](https://rustpad-studio.vercel.app/) · **Latest Release (`v3.0.17`)**: [GitHub Releases](https://github.com/Nour-yahyaoui/rustpad/releases/tag/v3.0.17)
 
 ![RustPad v3.0 Word Studio — Smooth Native Canvas, Dark Mode, Inline Math & Track Changes](docs/screenshots/word-studio.png)
 
 ---
 
-## Download `v3.0.13` Prebuilt Native Binaries
+## Download `v3.0.17` Prebuilt Native Binaries
 
 | Platform | Architecture | Artifact |
 | :--- | :--- | :--- |
-| **Windows 10 / 11** | `x86_64` (Win32 GDI + DWM Dark Titlebar + Zero Console Window + Spooler) | [`rustpad-v3.0.13-windows-x86_64.exe`](https://github.com/Nour-yahyaoui/rustpad/releases/download/v3.0.17/rustpad-v3.0.13-windows-x86_64.exe) · [`rustpad.exe`](https://github.com/Nour-yahyaoui/rustpad/releases/download/v3.0.17/rustpad.exe) |
-| **Linux Desktop & CLI** | `x86_64` (`dlopen` X11 `_GTK_THEME_VARIANT` + CUPS/LP + Headless CLI) | [`rustpad-v3.0.13-linux-x86_64`](https://github.com/Nour-yahyaoui/rustpad/releases/download/v3.0.17/rustpad-v3.0.17-linux-x86_64) |
+| **Windows 10 / 11** | `x86_64` (Win32 GDI + DWM Dark Titlebar + Zero Console Window + Spooler) | [`rustpad-v3.0.17-windows-x86_64.exe`](https://github.com/Nour-yahyaoui/rustpad/releases/download/v3.0.17/rustpad-v3.0.17-windows-x86_64.exe) · [`rustpad.exe`](https://github.com/Nour-yahyaoui/rustpad/releases/download/v3.0.17/rustpad.exe) |
+| **Linux Desktop & CLI** | `x86_64` (`dlopen` X11 `_GTK_THEME_VARIANT` + CUPS/LP + Headless CLI) | [`rustpad-v3.0.17-linux-x86_64`](https://github.com/Nour-yahyaoui/rustpad/releases/download/v3.0.17/rustpad-v3.0.17-linux-x86_64) |
 | **SHA-256 Checksums** | Cryptographic release manifest (`windows` + `linux`) | [`SHA256SUMS.txt`](https://github.com/Nour-yahyaoui/rustpad/releases/download/v3.0.17/SHA256SUMS.txt) |
+
+> Launching the downloaded binary for the first time opens the **First-Run Setup Wizard** (install natively with shortcuts & file associations, or run Portable). You can also install headlessly via `rustpad --install` and remove everything cleanly with `rustpad --uninstall`.
+
+---
+
+## What's New in `v3.0.17` — Blank-Sheet Placeholder Overlap Fix
+
+- **Fixed Overlapping Initial Text on Blank Word Sheets**: The *"Start writing on this A4 sheet, type / for Math (/sum, /quad), or select words to highlight…"* placeholder and the empty-paragraph affordance hint (*"Type prose, /table 4x3, /image…"*) plus the inline `+ Image` / `+ Table` launcher chips no longer stack on the same baseline. The blank-sheet placeholder is now the single ghost text — clipped with right-side room reserved — and the chips render cleanly beside it.
+
+---
+
+## What's New in `v3.0.16` — First-Run Setup & Real-World Desktop Installation Wizard
+
+- **Native 4-Step Setup & Desktop Installation Wizard (`app/src/installer.rs`)**: First-time launches after download open a full-window installer (`Welcome & License` → `Destination & Shortcuts` → `Studio Appearance` with 3 live theme preview cards → `Install & Launch` with real async progress & log console) instead of dropping into a pre-opened document, with a 1-click **Portable Mode** opt-out persisted in `setup_state.conf`.
+- **100% Real Per-User OS Integration (Zero Admin/UAC, 0 External Crates)**: Copies the executable + icon assets to `%LOCALAPPDATA%\Programs\RustPad` (Windows) / `~/.local/share/rustpad` (Linux); creates Desktop & Start Menu shortcuts via native Win32 COM `IShellLinkW` with a pure-Rust `[MS-SHLLINK]` `.lnk` binary fallback (and freedesktop `.desktop` launchers on Linux); registers `.docx`/`.pdf` *"Open with RustPad"* (`HKCU\Software\Classes` + `SHChangeNotify` / `mimeapps.list`); optionally adds `rustpad` to User `PATH`; and registers a clean uninstaller in Windows Installed Apps.
+- **New Installer CLI**: `rustpad --setup` (reopen wizard anytime), `rustpad --install`, and `rustpad --uninstall [--quiet]`, plus a Home Hub *"Desktop Setup & OS Integration"* entry and `Ctrl+K` command. Post-setup launches start cleanly on the Home Launchpad.
+
+---
+
+## What's New in `v3.0.15` — Garbled PDF Text Fix: `/ToUnicode` CMap Decoding for CID/Type0 Fonts
+
+- **Word-Exported PDFs No Longer Show Scattered Symbols**: The PDF parser now resolves each page's `/Font` resources (including inherited `/Parent` resources), loads every font's `/ToUnicode` CMap (`beginbfchar` + `beginbfrange`, multi-codepoint ligatures, UTF-16BE surrogate pairs), and decodes composite-font (`/Type0` + `/Identity-H`) hex strings as CIDs instead of WinAnsi bytes — PDFs exported from Microsoft Word (subset `Aptos` / `SymbolMT` / `SegoeUIEmoji` fonts) extract clean text. Also added `'` / `"` / `TL` / `T*` text operators and UTF-16BE BOM handling for PDF metadata strings.
+
+---
+
+## What's New in `v3.0.14` — Colorful Marker Highlights (`8` Curated Swatches)
+
+- **Curated 8-Color Marker Highlight Palette**: `Lavender`, `Peach`, `Lime`, and `Stone` join `Amber`, `Mint`, `Sky`, and `Rose`, driven by a split `Mark | ▾` ribbon control with live color underline, a floating selection mini-toolbar with 1-click swatch dots, `Ctrl+Shift+H` toggle, and `No Highlight (Clear)` — synchronized with PDF Studio's `Highlight` annotation tool.
+- **Lossless `.docx` & HTML5 `<mark>` Export**: Expanded legacy OOXML `<w:highlight>` color mapping alongside exact 24-bit `<w:shd w:fill="RRGGBB"/>` serialization, plus semantic `<mark style="background-color:#RRGGBB">` rendering in `word_to_html`.
 
 ---
 
@@ -86,7 +113,7 @@
 - **Forensic Secure Atomic Saves (`0600`)**: Writes via permission-locked (`0600` on Unix) temporary sibling files with `sync_all()` disk flush before atomic rename so half-written or world-readable temp files never leak sensitive content.
 
 ### Pillar E — Productivity, WAL Autosave & Quality Audits
-- ** Crash-Safe Periodic WAL Autosave**: Automatically snapshots dirty documents every 45 seconds into SHA-256-verified Write-Ahead Log frames alongside multi-step Undo/Redo and local Version Snapshots (`Ctrl+Shift+S`).
+- **Crash-Safe Periodic WAL Autosave**: Automatically snapshots dirty documents every 45 seconds into SHA-256-verified Write-Ahead Log frames alongside multi-step Undo/Redo and local Version Snapshots (`Ctrl+Shift+S`).
 - **Multi-Surface Search, Duplicate Paragraph & Broken Link Detection**: Searches across body, tables, headers/footers, footnotes, endnotes, and comments, and flags duplicate boilerplate clauses and broken internal `#anchor` / empty external hyperlinks inside the Document Inspector (`Ctrl+Shift+J`).
 
 ### Pillar F — HTML5 Export, Pure-Rust Offline OCR, Batch Engine & 19-Command CLI
@@ -96,7 +123,7 @@
 
 ---
 
-## 18-Command Headless Enterprise & Intelligence CLI
+## 21-Command Headless Enterprise & Intelligence CLI
 
 Run `rustpad --help` on Windows, Linux, or macOS for headless CI/CD, legal ops, and CISO automation:
 
@@ -126,7 +153,7 @@ rustpad convert Handbook.docx Handbook.pdf
 rustpad batch pdf ./contracts_dir -o ./pdf_exports
 
 # 6. Supply-Chain SBOM & MDM Air-Gapped Offline Policy
-rustpad sbom -o rustpad-v3.0.13.cdx.json
+rustpad sbom -o rustpad-v3.0.17.cdx.json
 rustpad policy --init-airgapped .rustpad-policy.json
 ```
 
@@ -144,7 +171,7 @@ rustpad policy --init-airgapped .rustpad-policy.json
 | `crates/power_tools` | `.docx` redactor & metadata cleaner, multi-surface search, batch ops, HTML5 converter, pure-Rust OCR, MDM DLP & SBOM | `0` |
 | `crates/rustpad_render` | `ThemeMode` (`Daylight`/`Midnight`/`HybridDarkDesk`), `StudioTheme`, TrueType 4×4 rasterizer, SDF painter, PNG/JPEG/BMP | `0` |
 | `crates/rustpad_window` | Native Win32 GDI + DWM Dark Titlebar & Linux X11 `_GTK_THEME_VARIANT`, HiDPI, clipboard, file dialogs & print spooler | `0` |
-| `app` (`rustpad`) | Unified 60–120Hz native desktop studio (`98` studio commands) + `18`-command headless CLI | `0` |
+| `app` (`rustpad`) | Unified 60–120Hz native desktop studio (`101` studio commands) + `21`-command headless CLI | `0` |
 
 ### Engineering Assumptions & Transparent Boundaries
 
@@ -174,7 +201,7 @@ Windows Authenticode code signing for **`rustpad-studio` / `rustpad`** is manage
 
 - **Committers, Reviewers & Approvers**: [Nour Yahyaoui (`@Nour-yahyaoui`)](https://github.com/Nour-yahyaoui)
 - **Reproducible CI Pipeline**: Release artifacts are built exclusively from public source commits via GitHub Actions ([`.github/workflows/release.yml`](.github/workflows/release.yml)) with `0` third-party `crates.io` runtime dependencies. Local/HSM Authenticode signing is also supported via [`scripts/sign-windows.ps1`](scripts/sign-windows.ps1).
-- **Privacy Policy**: The v3.0.13 application source removes the bundled AI agent and its HTTP/WinHTTP bridges. Core document editing is local; this statement does not imply that operating-system services such as printing are network-free.
+- **Privacy Policy**: Since `v3.0.13`, the application source ships without the bundled AI agent and its HTTP/WinHTTP bridges. Core document editing is local; this statement does not imply that operating-system services such as printing are network-free.
 
 ---
 
