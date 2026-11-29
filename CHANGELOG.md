@@ -2,6 +2,10 @@
 
 All notable additions to **RustPad** (authored by **Nour Yahyaoui** — [LinkedIn](https://www.linkedin.com/in/nour-yahyaoui-86987b36b) · [@Nour-yahyaoui](https://github.com/Nour-yahyaoui) · `nourryahyaoui@gmail.com`) follow our continuous release workflow (`Issue → PR → CI Matrix → GitHub Release`).
 
+## [v3.0.17] - 2026-10-26 — Blank-Sheet Placeholder Overlap Fix
+### Fixed
+- **No More Overlapping Ghost Text on a Blank Word Sheet (`app/src/word_view.rs`)**: On a brand-new blank document, the *"Start writing on this A4 sheet, type / for Math (/sum, /quad), or select words to highlight…"* placeholder and the empty-paragraph affordance hint (*"Type prose, /table 4x3, /image…"*) plus the `+ Image` / `+ Table` launcher chips all rendered on top of each other at the same baseline. Now the blank-sheet placeholder is the single ghost text (clipped with right-side room reserved), and the chips sit cleanly beside it with zero overlap.
+
 ## [v3.0.16] - 2026-10-26 — First-Run Setup & Real-World Desktop Installation Wizard
 ### Added
 - **Native First-Run Setup & Desktop Installer (`app/src/installer.rs`, `app/src/ui_paint.rs`, `app/src/state.rs`, `app/src/main.rs`)**:
