@@ -8,9 +8,9 @@
 [![Portfolio](https://img.shields.io/badge/portfolio-nour--yahyaoui.vercel.app-1A1917?style=flat-square)](https://nour-yahyaoui.vercel.app/projects/rustpad)
 
 
-**RustPad Studio (`rustpad`) `v3.0.13`** is a native, sovereign, **zero-dependency (`0` external `crates.io` crates)** desktop & CLI document intelligence engine written in **100% pure Rust**. Built directly on native Win32 GDI + Windows 11 DWM & Linux X11 with a custom TrueType (`.ttf`) 4×4 supersampled rasterizer, 83+ classical multi-span inline math templates (`Alt+=` / `/math`), non-blocking `LazyZipArchive` 100+ MB `.docx` streaming parser, OOXML validator & corrupt-archive repair engine, character/paragraph redline & conflict-aware 3-way `.docx` smart merger, permanent `.docx` redactor plus modeled-content PDF redaction tools, and pure-Rust offline OCR — shipping as a **~4.1 MB** standalone native executable (`< 90 ms` cold start, `0` Electron/Chromium/WebView bloat, no bundled AI agent, no telemetry).
+**RustPad Studio (`rustpad`) `v3.0.17`** is a native, sovereign, **zero-dependency (`0` external `crates.io` crates)** desktop & CLI document intelligence engine written in **100% pure Rust**. Built directly on native Win32 GDI + Windows 11 DWM & Linux X11 with a custom TrueType (`.ttf`) 4×4 supersampled rasterizer, 83+ classical multi-span inline math templates (`Alt+=` / `/math`), non-blocking `LazyZipArchive` 100+ MB `.docx` streaming parser, OOXML validator & corrupt-archive repair engine, character/paragraph redline & conflict-aware 3-way `.docx` smart merger, permanent `.docx` redactor plus modeled-content PDF redaction tools, and pure-Rust offline OCR — shipping as a **~4.1 MB** standalone native executable (`< 90 ms` cold start, `0` Electron/Chromium/WebView bloat, no bundled AI agent, no telemetry).
 
-> **Portfolio Case Study**: [nour-yahyaoui.vercel.app/projects/rustpad](https://nour-yahyaoui.vercel.app/projects/rustpad) · **Interactive Studio Showcase**: [rustpad-studio.vercel.app](https://rustpad-studio.vercel.app/) · **Latest Release (`v3.0.13`)**: [GitHub Releases](https://github.com/Nour-yahyaoui/rustpad/releases/tag/v3.0.13)
+> **Portfolio Case Study**: [nour-yahyaoui.vercel.app/projects/rustpad](https://nour-yahyaoui.vercel.app/projects/rustpad) · **Interactive Studio Showcase**: [rustpad-studio.vercel.app](https://rustpad-studio.vercel.app/) · **Latest Release (`v3.0.13`)**: [GitHub Releases](https://github.com/Nour-yahyaoui/rustpad/releases/tag/v3.0.17)
 
 ![RustPad v3.0 Word Studio — Smooth Native Canvas, Dark Mode, Inline Math & Track Changes](docs/screenshots/word-studio.png)
 
@@ -20,9 +20,9 @@
 
 | Platform | Architecture | Artifact |
 | :--- | :--- | :--- |
-| **Windows 10 / 11** | `x86_64` (Win32 GDI + DWM Dark Titlebar + Zero Console Window + Spooler) | [`rustpad-v3.0.13-windows-x86_64.exe`](https://github.com/Nour-yahyaoui/rustpad/releases/download/v3.0.13/rustpad-v3.0.13-windows-x86_64.exe) · [`rustpad.exe`](https://github.com/Nour-yahyaoui/rustpad/releases/download/v3.0.13/rustpad.exe) |
-| **Linux Desktop & CLI** | `x86_64` (`dlopen` X11 `_GTK_THEME_VARIANT` + CUPS/LP + Headless CLI) | [`rustpad-v3.0.13-linux-x86_64`](https://github.com/Nour-yahyaoui/rustpad/releases/download/v3.0.13/rustpad-v3.0.13-linux-x86_64) |
-| **SHA-256 Checksums** | Cryptographic release manifest (`windows` + `linux`) | [`SHA256SUMS.txt`](https://github.com/Nour-yahyaoui/rustpad/releases/download/v3.0.13/SHA256SUMS.txt) |
+| **Windows 10 / 11** | `x86_64` (Win32 GDI + DWM Dark Titlebar + Zero Console Window + Spooler) | [`rustpad-v3.0.13-windows-x86_64.exe`](https://github.com/Nour-yahyaoui/rustpad/releases/download/v3.0.17/rustpad-v3.0.13-windows-x86_64.exe) · [`rustpad.exe`](https://github.com/Nour-yahyaoui/rustpad/releases/download/v3.0.17/rustpad.exe) |
+| **Linux Desktop & CLI** | `x86_64` (`dlopen` X11 `_GTK_THEME_VARIANT` + CUPS/LP + Headless CLI) | [`rustpad-v3.0.13-linux-x86_64`](https://github.com/Nour-yahyaoui/rustpad/releases/download/v3.0.17/rustpad-v3.0.17-linux-x86_64) |
+| **SHA-256 Checksums** | Cryptographic release manifest (`windows` + `linux`) | [`SHA256SUMS.txt`](https://github.com/Nour-yahyaoui/rustpad/releases/download/v3.0.17/SHA256SUMS.txt) |
 
 ---
 
